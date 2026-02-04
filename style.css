@@ -23,7 +23,7 @@ html{
     overflow-x: hidden;
 }
 body{
-    background: var(--bg-color);
+    /* background: var(--bg-color); */
     color: var(--text-color);
 }
 
@@ -223,7 +223,7 @@ span{
 }
 .services-container .services-box{
     flex: 1 1 30rem;
-    background: var(--snd-bg-color);
+    /* background: var(--snd-bg-color); */
     padding: 6rem 2rem 6rem;
     border-radius: 2rem;
     text-align: center;
@@ -339,7 +339,7 @@ span{
     padding: 1.5rem;
     font-size: 1.6rem;
     color: var(--text-color);
-    background: var(--bg-color);
+    /* background: var(--bg-color); */
     border-radius: 0.8rem;
     border: 0.25rem solid var(--main-color);
     margin: 0,7rem 0;
@@ -357,7 +357,7 @@ span{
     bottom: 0;
     width: 100%;
     padding: 40px 0;
-    background-color: var(--snd-bg-color);
+    /* background-color: var(--snd-bg-color); */
 }
 .footer .social {
     text-align: center;
